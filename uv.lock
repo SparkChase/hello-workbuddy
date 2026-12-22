@@ -834,12 +834,14 @@ version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
     { name = "agentscope" },
+    { name = "pydantic" },
     { name = "python-dotenv" },
 ]
 
 [package.metadata]
 requires-dist = [
     { name = "agentscope", specifier = ">=2.0,<3" },
+    { name = "pydantic", specifier = ">=2" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
 ]
 
