@@ -11,3 +11,6 @@ wheels/
 .env
 # 参考资料：上游教程仓库（不纳入本项目提交）
 mini-workbuddy/
+
+# 第 5 章运行时生成的工作区
+code/ch05/sandbox/
