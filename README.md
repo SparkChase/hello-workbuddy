@@ -27,6 +27,8 @@ uv run python code/ch01/main.py
 | `code/ch02/` | 第 2 章：Msg 结构、role 约束、Event 事件流 |
 | `code/ch03/` | 第 3 章：FunctionTool 与 Toolkit，给 Agent 装上工具 |
 | `code/ch04/` | 第 4 章：手写 ReAct 循环，再用事件时间线看框架版 |
+| `code/ch05/` | 第 5 章：LocalWorkspace 工作区、路径锚点与 offloader |
+| `code/ch06/` | 第 6 章：FunctionTool / ToolBase 自定义工具与 Pydantic 参数 |
 | `docs/` | 章节正文 |
 
 ## 进度
@@ -35,3 +37,5 @@ uv run python code/ch01/main.py
 - [x] 第 2 章　读懂一次对话
 - [x] 第 3 章　给它一双手
 - [x] 第 4 章　解剖 ReAct 循环
+- [x] 第 5 章　装进一个工作区
+- [x] 第 6 章　工具不够用就自己造
