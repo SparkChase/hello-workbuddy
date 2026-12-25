@@ -29,6 +29,8 @@ uv run python code/ch01/main.py
 | `code/ch04/` | 第 4 章：手写 ReAct 循环，再用事件时间线看框架版 |
 | `code/ch05/` | 第 5 章：LocalWorkspace 工作区、路径锚点与 offloader |
 | `code/ch06/` | 第 6 章：FunctionTool / ToolBase 自定义工具与 Pydantic 参数 |
+| `code/ch07/` | 第 7 章：权限模式、规则与人在环确认 |
+| `code/ch08/` | 第 8 章：结构化输出拿方案、选方案与批准执行两道关 |
 | `docs/` | 章节正文 |
 
 ## 进度
@@ -39,3 +41,5 @@ uv run python code/ch01/main.py
 - [x] 第 4 章　解剖 ReAct 循环
 - [x] 第 5 章　装进一个工作区
 - [x] 第 6 章　工具不够用就自己造
+- [x] 第 7 章　别让它乱删东西
+- [x] 第 8 章　别乱猜，先问一句
